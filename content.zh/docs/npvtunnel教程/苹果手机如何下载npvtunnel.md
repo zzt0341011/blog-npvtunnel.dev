@@ -9,16 +9,27 @@
 - 友情提示，有些id可能不能使用，更换即可
 - 下载完应用以后，请马上退出苹果账号
 - 请务必登录苹果商店，不要在设置里面登录
-- 最后更新时间：2026年10月02日
+- 最后更新时间：2026年11月26日
 
 ```
-vgilesgh42@gmail.com ---- 4HWwRkya6B
-13653311008@163.com ---- dxxaUM4bUc
-MirandzpiHugh848@icloud.com ---- spkV7Q52C1
-15949487368@163.com ---- C32NXuWfP6
-qfvblj2968@163.com ---- 1qNQ2sDUJ1
-uchtredmagowandf5018@gmail.com ---- Y3B9gtum4K
-15545231839@163.com ---- nA1RKfzdDa
+| 账号 (Email) | 密码 (Password) |
+| --- | --- |
+| 13653311008@163.com | dxxaUM4bUc |
+| MirandzpiHugh848@icloud.com | spkV7Q52C1 |
+| 15949487368@163.com | C32NXuWfP6 |
+| qfvblj2968@163.com | 1qNQ2sDUJ1 |
+| uchtredmagowandf5018@gmail.com | Y3B9gtum4K |
+| 15545231839@163.com | nA1RKfzdDa |
+| qian2007495zhan@163.com | CkMNTrafY8 |
+| tisacantara@hotmail.com | vU4RrgJxnS |
+| 15623509212@163.com | 2pcWDxaabj |
+| pamela53chadwickmjj@outlook.com | ef6BRTCpTj |
+| 18968225444@163.com | Q5bhPTtDvZ |
+| 18235265599@163.com | jw6VpJ7g7w |
+| andersenproschvc2764@gmail.com | FAy8cCAE8R |
+| miastnley@gmail.com | Dd13c8e6d |
+| 18562556274@163.com | sU7eaDtGze |
+
 ```
 
 ### 2、购买成品美国苹果id
